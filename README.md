@@ -1,1 +1,1 @@
-# useexpcards-website
+Upload all files to GitHub and deploy as a Render Static Site.
